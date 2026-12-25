@@ -74,7 +74,7 @@ ORDER BY avg_charges DESC;
 -- ----------------------------------------------------------------
 -- QUERY 4: Readmission Rate by Patient Age Group
 -- Purpose : Identify which age groups are most vulnerable
--- Insight : 85+ patients had highest readmission rate and avg cost
+-- Insight : No meaningful difference by age (12.4% to 12.8%)
 -- ----------------------------------------------------------------
 SELECT
     patient_age_group,
