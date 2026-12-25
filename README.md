@@ -19,10 +19,11 @@ End-to-end analysis of CMS Medicare-style claims data using SQL, Python, and Pow
 
 ## Key findings
 
-- **Ohio** had the highest 30-day readmission rate at **14.1%** — 1.6 points above the national mean
+- **Ohio** had the highest 30-day readmission rate at **14.1%** — 1.6 points above the 10-state mean
 - **Cardiovascular** was the highest-cost diagnosis at **~$68K avg billed**, with a significant gap vs Medicare reimbursement
 - **Specialty hospitals** had the highest readmission rate (13.2%); **Critical Access** had the lowest (12.2%)
-- **85+ patients** showed the highest readmission vulnerability across all age groups
+- **No meaningful age pattern:** readmission rates ranged only from 12.4% to 12.8% across age groups
+- **Data is synthetic:** findings demonstrate the method and do not describe real patients or hospitals
 
 ---
 
@@ -81,7 +82,7 @@ python export_powerbi.py
 | 1 | 30-day readmission rate by state | Ohio highest at 14.1% |
 | 2 | Cost drivers by diagnosis category | Cardiovascular ~$68K avg billed |
 | 3 | Performance by provider type | Teaching hospitals bill most; Critical Access readmit least |
-| 4 | Readmission rate by age group | 85+ most vulnerable |
+| 4 | Readmission rate by age group | No meaningful difference (12.4–12.8%) |
 | 5 | Year-over-year payment trends | Medicare payment shifts 2021–2023 |
 | 6 | Top 10 highest-cost providers | Provider-level cost outlier detection |
 
